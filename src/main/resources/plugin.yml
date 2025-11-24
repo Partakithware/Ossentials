@@ -1,0 +1,198 @@
+name: Ossentials
+version: 1.0.2
+main: com.partakith.oCore
+description: Ossentials Core
+author: Partakith
+website: https://github.com/Partakithware
+api-version: '1.21' # Using '1.21' is safer than '1.21.8' as per Bukkit standards
+
+commands:
+  fly:
+    description: Toggles flight mode for the player.
+    usage: /<command> [player] # Updated usage to reflect command changes
+    permission: ossentials.command.fly
+  feed:
+    description: Restores player's hunger and saturation.
+    usage: /<command> [player] # Updated usage to reflect command changes
+    permission: ossentials.command.feed
+  sethome:
+    description: Sets a personal home at your current location.
+    usage: /<command> <name>
+    permission: ossentials.command.sethome
+  home:
+    description: Teleports the player to a saved home.
+    usage: /<command> <name>
+    permission: ossentials.command.home
+    aliases: [go home]
+  delhome:
+    description: Deletes a personal home.
+    usage: /<command> <name>
+    permission: ossentials.command.delhome
+  flyspeed:
+    description: Sets the player's flight speed (1-10).
+    usage: /<command> <speed> [player] # Updated usage to reflect command changes
+    permission: ossentials.command.flyspeed
+    aliases: [fs]
+  spawn:
+    description: Teleports the player to the server spawn point.
+    usage: /<command>
+    permission: ossentials.command.spawn
+  setspawn:
+    description: Sets the server spawn point at your current location.
+    usage: /<command>
+    permission: ossentials.command.setspawn
+  warpcreate:
+    description: Creates a new server warp point.
+    usage: /<command> <name>
+    permission: ossentials.command.warpcreate
+  warp:
+    description: Teleports the player to a specified warp point.
+    usage: /<command> [name]
+    permission: ossentials.command.warp
+    aliases: [w]
+  warpdel:
+    description: Deletes a server warp point.
+    usage: /<command> <name>
+    permission: ossentials.command.warpdel
+  kitcreate:
+    description: Creates a new kit using a GUI editor.
+    usage: /<command> <name>
+    permission: ossentials.command.kitcreate
+  kitedit:
+    description: Edits an existing kit using a GUI editor.
+    usage: /<command> <name>
+    permission: ossentials.command.kitedit
+  kitdelete:
+    description: Deletes a kit permanently.
+    usage: /<command> <name>
+    permission: ossentials.command.kitdelete
+  kitdelay:
+    description: Sets the cooldown for a kit (H.M format).
+    usage: /<command> <kitname> <hours>.<minutes>
+    permission: ossentials.command.kitdelay
+  kit:
+    description: Claim a server kit.
+    usage: /<command> [name]
+    permission: ossentials.command.kit
+  craft:
+    description: Opens a portable crafting table.
+    usage: /<command>
+    permission: ossentials.command.craft
+  anvil:
+    description: Opens a portable anvil.
+    usage: /<command>
+    permission: ossentials.command.anvil
+  stonecutter:
+    description: Opens a portable stonecutter.
+    usage: /<command>
+    permission: ossentials.command.stonecutter
+  furnace:
+    description: Opens a portable furnace.
+    usage: /<command>
+    permission: ossentials.command.furnace
+  enchant:
+    description: Opens a portable enchanting table.
+    usage: /<command>
+    permission: ossentials.command.enchant
+  loom:
+    description: Opens a portable loom.
+    usage: /<command>
+    permission: ossentials.command.loom
+  grindstone:
+    description: Opens a portable grindstone.
+    usage: /<command>
+    permission: ossentials.command.grindstone
+  smoker:
+    description: Opens a portable smoker.
+    usage: /<command>
+    permission: ossentials.command.smoker
+  smithingtable:
+    description: Opens a portable smithing table.
+    usage: /<command>
+    permission: ossentials.command.smithingtable
+  cartography:
+    description: Opens a portable cartography table.
+    usage: /<command>
+    permission: ossentials.command.cartography
+  blastfurnace:
+    description: Opens a portable blast furnace.
+    usage: /<command>
+    permission: ossentials.command.blastfurnace
+  tpa:
+    description: Requests to teleport to another player.
+    usage: /<command> <player>
+    permission: ossentials.command.tpa
+  tpahere:
+    description: Requests another player to teleport to you.
+    usage: /<command> <player>
+    permission: ossentials.command.tpahere
+  tpaccept:
+    description: Accepts the latest pending teleport request.
+    usage: /<command>
+    permission: ossentials.command.tpaccept
+  tpdeny:
+    description: Denies the latest pending teleport request.
+    usage: /<command>
+    permission: ossentials.command.tpdeny
+  nick: # NEW COMMAND ENTRY
+    description: Sets the player's custom nickname. Use 'reset' to clear.
+    usage: /<command> <nickname> | /<command> <player> <nickname>
+    permission: ossentials.command.nick
+    aliases: [nickname]
+  chatcolor:
+    description: Sets the player's custom chat color.
+    usage: /chatcolor <colorname|default>
+    permission: ossentials.command.chatcolor
+    permission-message: You do not have permission to set your chat color.
+  repair:
+    description: Repairs the item currently held in the player's hand.
+    usage: /repair
+    aliases: [fix]
+    permission: ossentials.command.repair
+    permission-message: You do not have permission to repair items.
+
+  repairall:
+    description: Repairs all repairable items in the player's inventory and armor slots.
+    usage: /repairall
+    aliases: [fixall]
+    permission: ossentials.command.repairall
+    permission-message: You do not have permission to repair all items.
+  ec:
+    description: Opens your multi-page Ender Chest.
+    usage: /ec
+    aliases: [enderchest]
+    permission: ossentials.command.enderchest
+    permission-message: You do not have permission to use the Ender Chest vault.
+  ecopen:
+    description: Opens another player's multi-page Ender Chest vault.
+    usage: /ecopen <player>
+    permission: ossentials.command.enderchest.admin
+    permission-message: You do not have permission to view other players' Ender Chests.
+permissions:
+  ossentials.command.fly:
+    description: Allows a player to toggle their own flight mode.
+    default: op
+  ossentials.command.fly.others:
+    description: Allows a player to toggle flight mode for others.
+    default: op 
+    
+  ossentials.command.feed:
+    description: Allows a player to restore their own hunger.
+    default: op
+  ossentials.command.feed.others:
+    description: Allows a player to restore hunger for others.
+    default: op 
+    
+  ossentials.command.flyspeed:
+    description: Allows a player to set their own fly speed (1-10).
+    default: op
+  ossentials.command.flyspeed.others:
+    description: Allows a player to set fly speed for others.
+    default: op
+
+  ossentials.command.nick: # NEW PERMISSION ENTRY
+    description: Allows a player to set or reset their own nickname.
+    default: op
+  ossentials.command.nick.others: # NEW PERMISSION ENTRY
+    description: Allows a player to set or reset other players' nicknames.
+    default: op

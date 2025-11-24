@@ -1,0 +1,20 @@
+# -------------------------------------
+# OSSENTIALS CHAT COLORS
+# Define custom colors, gradients, and formats players can use for their chat.
+#
+# The key (e.g., 'red', 'gold_gradient') is the name the player uses in /chatcolor <name>.
+# The permission node is: ossentials.chatcolor.<name>
+# The value is the MiniMessage tag used to start the message.
+# -------------------------------------
+
+chatcolors:
+  default: "<white>" # Always required as a fallback color
+  red: "<red>"
+  blue: "<blue>"
+  gold: "<gold>"
+  redblue: "<gradient:#FF4444:#4444FF>"
+  bold_red: "<bold><red>"
+  rainbow_fade: "<rainbow>"
+  
+  # Example of a highly exclusive rank color
+  cosmic: "<gradient:gold:yellow:white:yellow:gold>"

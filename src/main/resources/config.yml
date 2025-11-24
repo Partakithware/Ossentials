@@ -1,0 +1,31 @@
+# -------------------------------------
+# OSSENTIALS CHAT SETTINGS
+# -------------------------------------
+
+# Enables or disables Ossentials' custom chat formatting.
+# If set to false, Ossentials will not interfere with any other chat plugins.
+enable-chat-formatting: true
+
+# The default chat format string.
+# Variables: {displayname}, {message}
+default-chat-format: '{displayname} ⬩ {message}'
+
+# --- Repair Command Cooldown Settings (in seconds) ---
+# Set to 0 to disable cooldown for the respective command.
+
+# Cooldown for /repair (repairs item in hand). Default is 10 minutes (600 seconds).
+repair-cooldown-seconds: 180
+
+# Cooldown for /repairall (repairs entire inventory). Default is 1 hour (3600 seconds).
+repairall-cooldown-seconds: 500
+
+# Ender Chest Configuration
+# -------------------------
+
+# If set to true, the plugin enables the multi-page Ender Chest vault.
+# Players can access multiple pages based on 'ossentials.enderchest.pages.<N>' permissions.
+# Right-clicking a physical Ender Chest block will open the virtual vault.
+#
+# If set to false, the commands (/ec, /enderchest, /ecopen) will open the
+# player's or target player's standard, vanilla Minecraft Ender Chest.
+enable-multi-page-enderchest: true
